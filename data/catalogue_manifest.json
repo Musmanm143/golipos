@@ -1,0 +1,163 @@
+{
+  "version": "2026-12-15.9-expansion5",
+  "built": "2026-12-15",
+  "note": "CEO plan 90 din expansion: company official lists se 144 candidates (Verify status, qeemat khali) generic-normalize + dedupe pipeline se guzaar kar add. Research: files/catalogue-expansion-research-2026-12-15.md. Commercial istemal se pehle company terms/ijazat aur DRAP availability confirm lazmi. | Data safai 2026-12-15: saaf brand naam (asal brand_original mein), Verified-class Rx sakht, Verify-class Rx sirf chetawani badge (pharmacist tasdeeq pending), generic/company saboot walay fill, 23 duplicate merge (stock/sale keeper par). Research: files/data-cleanup-2026-12-15/README-data-cleanup-report.md | Surgical/items 2026-12-15: syringe/tape/gloves/devices/baby/personal/nutrition/ortho items Pakistan public listings saboot ke saath, item_category filter, qeemat reference price_verified=0. | Surgical/items 2026-12-15: syringe/tape/gloves/devices/baby/personal/nutrition/ortho items Pakistan public listings saboot ke saath, item_category filter, qeemat reference price_verified=0. | Surgical/items 2026-12-15: syringe/tape/gloves/devices/baby/personal/nutrition/ortho items Pakistan public listings saboot ke saath, item_category filter, qeemat reference price_verified=0.",
+  "pakistan": {
+    "Company official list 2026-12-15": 144,
+    "Pakistan public listing 2026-12-15 (surgical/items)": 579,
+    "RxGuard (DRAP records)": 1065,
+    "OpenDoc-Pakistan (essential)": 386,
+    "Company official list 2026-12-15 (expansion 3)": 86,
+    "Medigyo (curated PK brands)": 120,
+    "Company official list 2026-12-15 (expansion 5)": 71,
+    "Company official list 2026-12-15 (expansion 2)": 29,
+    "Company official list 2026-12-15 (expansion 4)": 80,
+    "Company official product page": 3,
+    "Public pharmacy listing": 12,
+    "DRAP recall alert (registration saboot)": 1,
+    "Business Recorder, DRAP approval": 1,
+    "Business Recorder launch khabar": 1,
+    "PSX filing khabar Dec 2026": 2,
+    "Market report (IQVIA hawala)": 3,
+    "Public listing, DRAP reg ke saath": 1,
+    "The News, DRAP registration": 1,
+    "Research paper, DRAP reg ke saath": 2,
+    "Public listing": 1,
+    "Company/press reports": 1,
+    "Company launch khabar 2024": 1,
+    "Market report 2026": 2,
+    "Public report": 1,
+    "DRAP register hawala (secondary)": 1,
+    "OpenDoc-Pakistan (marketed)": 241,
+    "Company PSX filing khabar": 1
+  },
+  "pakistan_total_after_cleanup": 2836,
+  "by_status": {
+    "Verify karna hai": 762,
+    "Pakistan-available": 2057,
+    "Nayi (recent launch)": 17
+  },
+  "verified_total": 2074,
+  "verify_total": 762,
+  "duplicates_removed": 0,
+  "generic_present": 2607,
+  "company_cleared_test3": 0,
+  "expansion": {
+    "candidates": 144,
+    "catalogue_before": 1870,
+    "catalogue_after": 2014,
+    "added": 144
+  },
+  "data_cleanup_2026_12_15": {
+    "before": {
+      "rows": 2014,
+      "rx_strict": 115,
+      "generic_empty": 288,
+      "company_empty": 821
+    },
+    "after": {
+      "rows": 1991,
+      "rx_strict": 773,
+      "rx_warning": 299,
+      "brand_cleaned": 244,
+      "generic_empty": 229,
+      "company_empty": 761,
+      "merged_removed": 23
+    }
+  },
+  "expansion2": {
+    "candidates": 29,
+    "catalogue_before": 2020,
+    "catalogue_after": 2020,
+    "added": 0
+  },
+  "latest_prices_2026_12_15": {
+    "applied_offline": 50,
+    "applied_firebase": 46,
+    "price_verified": 0,
+    "note": "MRP saboot ke saath files/latest-price-list-2026-12-15.md; direct DRAP saboot na milne par price_verified=0, billing rok barqarar"
+  },
+  "expansion3": {
+    "candidates_file": 87,
+    "excluded_lovenox": 1,
+    "candidates": 86,
+    "catalogue_before": 2020,
+    "catalogue_after": 2106,
+    "added": 86,
+    "excluded_note": "Don Valley Lovenox integrate nahi hua: brand naam doosri mashhoor dawa se milta julta hai, official page par Levofloxacin likha hai — khaas verify baqi hai."
+  },
+  "expansion4": {
+    "candidates_file": 80,
+    "candidates": 80,
+    "catalogue_before": 2106,
+    "catalogue_after": 2186,
+    "added": 80,
+    "excluded_note": "Don Valley Lovenox integrate nahi hua: brand naam doosri mashhoor dawa se milta julta hai, official page par Levofloxacin likha hai — khaas verify baqi hai."
+  },
+  "latest_prices_batch2": {
+    "file": "files/latest-price-list-batch2-2026-12-15.csv",
+    "listings_researched": 350,
+    "applied_offline": 57,
+    "applied_firebase": 40,
+    "drap_quoted": 1,
+    "online_reference": 68,
+    "price_verified": 0,
+    "note": "69 listings match huin lekin 10 ek hi strength-khali catalogue row par overlap huin; catalogue rows 59. Direct DRAP official saboot nahi mila; sab reference, billing rok barqarar."
+  },
+  "total": 2836,
+  "surgical_items": {
+    "added": 579,
+    "categories": {
+      "Surgical": 192,
+      "Devices": 85,
+      "Ortho Support": 62,
+      "Baby Care": 121,
+      "Personal Care": 69,
+      "Nutrition": 50
+    },
+    "priced_reference": 503
+  },
+  "catalogue_sync_2026_12_15": {
+    "note": "Offline master dono versions mein ek hi file. Firebase purani shakal par tha (2,289 medicine: duplicate variants zyada, expansion-1 ghayab, qeemat kam); us ki unique maloomat (pack/company/generic/source_url, unique brand+strength match par) master mein merge karke dono file ek jaisi kar di gayeen. Sync se pehle ki Firebase file files/audit-fix-2026-12-15/ mein mehfooz hai.",
+    "final_total": 2765,
+    "medicine": 2186,
+    "non_medicine": 579,
+    "priced_rows": 840,
+    "price_verified": 0,
+    "fills": {
+      "source_url_from_note": 918
+    }
+  },
+  "barcode_column_2026_12_15": {
+    "note": "Catalogue mein barcode column add (tamam khali — koi manufacturer barcode invent nahi). Dukaan scanner se asal barcode bharegi ya internal code assign karegi; import dono versions mein column parhta hai.",
+    "rows_with_barcode": 0,
+    "total": 2765
+  },
+  "expansion5": {
+    "candidates_file": 72,
+    "companies": {
+      "NovaMed Pharmaceuticals": 20,
+      "Mass Pharma": 25,
+      "Scilife Pharma": 27
+    },
+    "dedupe_skipped": 1,
+    "catalogue_before": 2765,
+    "catalogue_after": 2836,
+    "added": 71,
+    "added_by_company": {
+      "NovaMed Pharmaceuticals": 20,
+      "Mass Pharma": 25,
+      "Scilife Pharma": 26
+    },
+    "priced_rows_after": 840,
+    "note": "NovaMed official EXPORT list hai; Pakistan market availability + DRAP registration sab rows par verify baqi. Qeemat khali, price_verified=0."
+  },
+  "latest_prices_batch3": {
+    "file": "files/latest-price-list-batch3-2026-12-15.csv",
+    "applied": 12,
+    "skipped": [],
+    "priced_rows_after": 852,
+    "price_verified": 0,
+    "note": "Public listings reference; direct official/DRAP saboot nahi mila, price_verified=0, billing rok barqarar."
+  }
+}
